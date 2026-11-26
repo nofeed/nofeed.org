@@ -4,10 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Nicholas Wieland — Senior Backend Engineer</title>
-    <meta name="description" content="Nicholas Wieland: Senior Backend Engineer and Tech Lead (Ruby on Rails, Elixir, Python) based in Mantova, Italy. Open to contract (B2B) or permanent roles, remote across Europe (CET).">
+    <meta name="description" content="Nicholas Wieland: Senior Backend Engineer and Tech Lead (Ruby, Ruby on Rails, Elixir, Python) based in Mantova, Italy. Open to contract (B2B) or permanent roles, remote across Europe (CET).">
     <meta name="author" content="Nicholas Wieland">
     <meta name="color-scheme" content="light dark">
     <link rel="canonical" href="https://nofeed.org/resume/">
+    <link rel="alternate" hreflang="en" href="https://nofeed.org/resume/">
+    <link rel="alternate" hreflang="it" href="https://nofeed.org/resume/it/">
+    <link rel="alternate" hreflang="x-default" href="https://nofeed.org/resume/">
     <link rel="icon" href="../img/resume/favicon.ico">
     <link rel="alternate" type="application/pdf" href="cv.pdf" title="Nicholas Wieland CV (PDF)">
     <link rel="stylesheet" href="../css/resume.css">
@@ -32,7 +35,7 @@
       "@context": "https://schema.org",
       "@type": "ProfilePage",
       "url": "https://nofeed.org/resume/",
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-11-26",
       "mainEntity": {
         "@type": "Person",
         "@id": "https://nofeed.org/#person",
@@ -94,25 +97,25 @@
             </ul>
           </address>
           <p class="availability">Open to contract (B2B) or permanent roles · Remote, CET · EU and US citizen</p>
-          <p class="web-only"><a class="pdf-link" href="cv.pdf">Download PDF</a></p>
+          <p class="web-only"><a class="pdf-link" href="cv.pdf">Download PDF</a> <a class="lang-link" href="it/" hreflang="it" lang="it">Versione italiana</a></p>
         </div>
         <img class="photo web-only" src="../img/resume/personal-240.jpg" width="120" height="120" alt="Photo of Nicholas Wieland">
       </header>
 
       <section aria-labelledby="summary">
         <h2 id="summary">Summary</h2>
-        <p>Backend engineer and tech lead with 20+ years building and leading production systems in <strong>Ruby on Rails</strong>, <strong>Elixir/Phoenix</strong> and <strong>Python</strong>. Led legacy rewrites and microservices migrations (70% lower resource use at Chorally), raised test coverage from 16% to 40% at indigo.ai, led teams of up to 6, and delivered UK government services for the Cabinet Office, Ministry of Justice and Department for Education. Currently building Torbido, a Rails 8 marketplace, as founder and sole developer.</p>
+        <p>Backend engineer and tech lead with 20+ years building and leading production systems in <strong>Ruby</strong> and <strong>Ruby on Rails</strong>, <strong>Elixir/Phoenix</strong> and <strong>Python</strong>. Led legacy rewrites and microservices migrations (70% lower resource use at Chorally), raised test coverage from 16% to 40% at indigo.ai, led teams of up to 6, and delivered UK government services for the Cabinet Office, Ministry of Justice and Department for Education. Currently building Torbido, a Rails 8 marketplace, as founder and sole developer.</p>
       </section>
 
       <section aria-labelledby="skills">
         <h2 id="skills">Skills</h2>
         <ul class="skills">
           <li><strong>Languages:</strong> Ruby, Elixir, Python, JavaScript, HTML, CSS, Elm</li>
-          <li><strong>Frameworks:</strong> Ruby on Rails, Hotwire, Sinatra, Padrino, Grape, Karafka, Phoenix, FastAPI, Django</li>
+          <li><strong>Frameworks:</strong> Ruby on Rails, Hotwire, Tailwind CSS, Sinatra, Padrino, Grape, Karafka, Phoenix, FastAPI, Django</li>
           <li><strong>Data:</strong> PostgreSQL, Redis, MySQL, MongoDB, SQL Server, Oracle, Elasticsearch, Meilisearch</li>
           <li><strong>Cloud &amp; DevOps:</strong> AWS (EC2, S3, RDS), Kubernetes, Docker, Heroku, GitHub Actions, CircleCI, Jenkins, Linux</li>
           <li><strong>Architecture:</strong> microservices, event streaming (Karafka, RabbitMQ), JSON:API, OpenAPI/Swagger, webhooks, background jobs</li>
-          <li class="web-only"><strong>Practices:</strong> legacy rewrites and migrations, automated testing, accessibility and usability, mentoring and hiring</li>
+          <li><strong>Practices:</strong> legacy rewrites and migrations, automated testing, accessibility and usability, mentoring and hiring</li>
           <li><strong>AI tooling:</strong> Claude Code and GitHub Copilot daily since early 2026; Claude API integration</li>
         </ul>
       </section>
@@ -121,295 +124,232 @@
         <h2 id="experience">Experience</h2>
 
         <article class="job">
+          <h3>Founder &amp; Lead Developer – <a href="https://torbido.it">Torbido</a></h3>
+          <p class="dates"><time datetime="2026-02">Feb 2026</time> – Present</p>
+          <p class="meta">Founder · Remote · Ruby on Rails 8, Hotwire, PostgreSQL, Stripe Connect, Meilisearch, Claude API</p>
           <img class="logo web-only" src="../img/resume/logo-torbido.svg" width="103" height="35" alt="Torbido logo" loading="lazy">
-          <h3>Founder &amp; Lead Developer · <a href="https://torbido.it">Torbido</a></h3>
-          <p class="meta"><time datetime="2026-02">Feb 2026</time> – Present · Italy</p>
           <ul>
-            <li>Built and launched a marketplace for Italian craft beer and artisanal spirits from scratch as sole developer: producer storefronts, checkout, commissions, reviews, AI-powered recommendations and geo (km 0) search.</li>
-            <li>In production, with 153+ PRs merged and 185+ commits.</li>
-            <li class="web-only">Extracted the recommendation engine into the open-source project Cicerone (see Open source).</li>
+            <li>Built and launched, as sole developer, a marketplace for Italian craft beer and artisanal spirits: producer storefronts, checkout, commissions, reviews, AI-powered recommendations and geo (km 0) search.</li>
+            <li>Shipped it to production with 153+ merged PRs, and extracted its recommendation engine into the open-source project Cicerone.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails 8, Hotwire, PostgreSQL, Stripe Connect, Meilisearch, Claude API</p>
         </article>
 
         <article class="job">
-          <h3>Software Engineer · <a href="https://indigo.ai">indigo.ai</a></h3>
-          <p class="meta"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-07">Jul 2026</time> · Remote</p>
+          <h3>Python Developer – <a href="https://www.safersaldatura.com/">Safer</a></h3>
+          <p class="dates"><time datetime="2026-02">Feb 2026</time> – <time datetime="2026-03">Mar 2026</time></p>
+          <p class="meta">Freelance · Remote · Python, Django</p>
           <ul>
-            <li>Owned the test suite: audited, fixed and expanded it, raising coverage from 16% to 40% and strengthening the testing culture.</li>
-            <li>Moved on to core platform features on the Elixir/Phoenix stack.</li>
+            <li>Built a Django dashboard for work orders, produced parts and production times, used across the company and running in production.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Elixir, Phoenix</p>
         </article>
 
         <article class="job">
-          <h3>Freelance Developer · <a href="https://www.safersaldatura.com/index.html">Safer</a></h3>
-          <p class="meta"><time datetime="2026-02">Feb 2026</time> – <time datetime="2026-03">Mar 2026</time> · Contract · Suzzara, Italy</p>
+          <h3>Senior Elixir Developer – <a href="https://indigo.ai">indigo.ai</a></h3>
+          <p class="dates"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-07">Jul 2026</time></p>
+          <p class="meta">Freelance · Remote · Elixir, Phoenix, pgvector</p>
           <ul>
-            <li>Built a Django dashboard to manage work orders, tracking pieces produced and production time; in production.</li>
+            <li>Built the RAG retrieval layer of the conversational AI platform, used by all customers: it pulls data from a pgvector database and supplies it as context to new chats.</li>
+            <li>Raised test coverage from 16% to 40%.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Python, Django</p>
         </article>
 
         <article class="job">
-          <h3>Freelance Developer · Telecom Italia</h3>
-          <p class="meta"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-02">Feb 2026</time> · Contract · Italy</p>
+          <h3>Python Developer – Telecom Italia</h3>
+          <p class="dates"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-02">Feb 2026</time></p>
+          <p class="meta">Freelance · Remote · Python, Tenable</p>
           <ul>
-            <li>Built a Python system using <a href="https://www.tenable.com/">Tenable</a> to check the security posture of company machines; helped deploy it to production.</li>
+            <li>Built a Python system integrated with <a href="https://www.tenable.com/">Tenable</a> to verify the security posture of company machines, part of a company-wide effort, and took it to production.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Python, Tenable</p>
         </article>
 
         <article class="job">
+          <h3>Team Lead – <a href="https://chorally.com">Chorally</a></h3>
+          <p class="dates"><time datetime="2023-09">Sep 2023</time> – <time datetime="2025-09">Sep 2025</time></p>
+          <p class="meta">Freelance · Remote · Ruby, Grape, Karafka/Kafka, Kubernetes, Docker</p>
           <img class="logo web-only" src="../img/resume/chorally.png" width="140" height="32" alt="Chorally logo" loading="lazy">
-          <h3>Team Lead · <a href="https://chorally.com">Chorally</a></h3>
-          <p class="meta"><time datetime="2023-09">Sep 2023</time> – <time datetime="2025-09">Sep 2025</time> · Remote</p>
           <ul>
-            <li>Led a team of 6 rebuilding the legacy architecture as Ruby microservices (Grape, Karafka event streaming) on Kubernetes.</li>
-            <li>Cut resource consumption by 70% and improved system stability and data consistency across all services.</li>
+            <li>Led a team of 6 rebuilding the legacy architecture as Ruby services on Kubernetes, alongside a Go team; built at least half of the platform (6–7 services) with continuous deployment.</li>
+            <li>Cut resource usage by 70%.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby, Grape, Karafka, Kubernetes, Docker</p>
         </article>
 
         <article class="job">
+          <h3>Senior Ruby Developer – <a href="https://www.ifad.org">IFAD (United Nations)</a></h3>
+          <p class="dates"><time datetime="2023-05">May 2023</time> – <time datetime="2023-09">Sep 2023</time></p>
+          <p class="meta">Freelance · Remote · Ruby on Rails, PostgreSQL, Active Storage</p>
           <img class="logo web-only" src="../img/resume/ifad.png" width="73" height="40" alt="IFAD logo" loading="lazy">
-          <h3>Lead Backend Engineer · <a href="https://www.ifad.org">IFAD</a></h3>
-          <p class="meta"><time datetime="2023-05">May 2023</time> – <time datetime="2023-09">Sep 2023</time> · Contract via NoFeed Ltd · Remote</p>
           <ul>
-            <li>Backend lead for OPEN, a Ruby on Rails procurement management system for IFAD's international operations.</li>
-            <li>Architected multi-locale (English, French, Spanish) and multi-currency support.</li>
-            <li class="web-only">Built a help system (backend and frontend) and file uploads with Active Storage, improved the internal journal system and fixed critical backend bugs.</li>
+            <li>Built backend features for OPEN, the procurement system used in all IFAD countries: multilingual (English, French, Spanish) and multi-currency support.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, PostgreSQL, Active Storage</p>
         </article>
 
         <article class="job">
+          <h3>Lead Ruby Developer – <a href="https://www.gov.uk/government/organisations/cabinet-office">Cabinet Office (UK)</a></h3>
+          <p class="dates"><time datetime="2023-02">Feb 2023</time> – <time datetime="2023-05">May 2023</time></p>
+          <p class="meta">Freelance · Remote · Ruby on Rails, PostgreSQL, Docker, Heroku</p>
           <img class="logo web-only" src="../img/resume/logo_cabinet.png" width="64" height="40" alt="Cabinet Office logo" loading="lazy">
-          <h3>Lead Backend Engineer · <a href="https://www.gov.uk/government/organisations/cabinet-office">Cabinet Office</a></h3>
-          <p class="meta"><time datetime="2023-02">Feb 2023</time> – <time datetime="2023-05">May 2023</time> · Contract via NoFeed Ltd · Remote</p>
           <ul>
-            <li>Built the Data Catalogue web application from scratch, leading and mentoring a team of 3 junior engineers.</li>
-            <li class="web-only">Designed JSON API endpoints for ministries to upload data catalogues, with background jobs synchronising HTTP endpoints.</li>
-            <li>Containerised the application and set up CI/CD to Heroku; the MVP secured funding for continued development.</li>
+            <li>Built the Data Catalogue from scratch: JSON APIs for ministries to upload their catalogues, background sync jobs, containerisation and CI/CD.</li>
+            <li>Mentored 3 junior engineers; the MVP succeeded and was funded for continued development.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, PostgreSQL, Docker, Heroku</p>
         </article>
 
         <article class="job">
+          <h3>Senior Ruby Developer – <a href="https://mara.xyz">Mara</a></h3>
+          <p class="dates"><time datetime="2022-10">Oct 2022</time> – <time datetime="2023-01">Jan 2023</time></p>
+          <p class="meta">Freelance · Remote · Ruby on Rails, Grape, PostgreSQL, Docker, AWS</p>
           <img class="logo web-only" src="../img/resume/logo_mara.png" width="30" height="40" alt="Mara logo" loading="lazy">
-          <h3>Lead Backend Engineer · <a href="https://mara.xyz">Mara</a></h3>
-          <p class="meta"><time datetime="2022-10">Oct 2022</time> – <time datetime="2023-01">Jan 2023</time> · Contract via NoFeed Ltd · Remote</p>
           <ul>
-            <li>Backend architect for the successful MVP launch (web, iOS, Android) of a cryptocurrency wallet for African markets.</li>
-            <li>Built the administration service (Rails with SSO) and the user management service, communicating over HTTP APIs.</li>
-            <li class="web-only">Scaled infrastructure with the DevOps team during rapid user growth.</li>
+            <li>Built the backend for the MVP launch (web, iOS, Android) of a cryptocurrency wallet for African markets: Rails/Grape microservices for administration, with SSO, and user management.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, Grape, PostgreSQL, Docker, AWS</p>
         </article>
 
         <article class="job">
+          <h3>Senior Ruby Developer – <a href="https://www.sohohouse.com/">Soho House</a></h3>
+          <p class="dates"><time datetime="2022-02">Feb 2022</time> – <time datetime="2022-09">Sep 2022</time></p>
+          <p class="meta">Freelance · Remote · Ruby on Rails, PostgreSQL, Docker, RabbitMQ, Kubernetes</p>
           <img class="logo web-only" src="../img/resume/sh.png" width="40" height="40" alt="Soho House logo" loading="lazy">
-          <h3>Lead Backend Engineer · <a href="https://www.sohohouse.com/">Soho House</a></h3>
-          <p class="meta"><time datetime="2022-02">Feb 2022</time> – <time datetime="2022-09">Sep 2022</time> · Contract via NoFeed Ltd · Remote</p>
           <ul>
-            <li>Built Soho House's social integration and experimented with Neo4j for storing social profiles.</li>
-            <li>Lead backend engineer on the Connect team: profile-service, checkin-service, hook and other microservices.</li>
+            <li>Built the social integration and the Connect team's microservices (profiles, check-ins, hooks) that let members message and interact with each other.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, PostgreSQL, Docker, RabbitMQ, Kubernetes</p>
         </article>
 
         <article class="job">
+          <h3>Lead Ruby Developer – <a href="https://www.gov.uk/government/organisations/department-for-education">Department for Education (UK)</a></h3>
+          <p class="dates"><time datetime="2021-10">Oct 2021</time> – <time datetime="2022-01">Jan 2022</time></p>
+          <p class="meta">Freelance · Remote · Ruby on Rails, PostgreSQL, Docker, GitHub Actions</p>
           <img class="logo web-only" src="../img/resume/doe.svg" width="40" height="40" alt="Department for Education logo" loading="lazy">
-          <h3>Lead Backend Engineer · <a href="https://www.gov.uk/government/organisations/department-for-education">Department for Education</a></h3>
-          <p class="meta"><time datetime="2021-10">Oct 2021</time> – <time datetime="2022-01">Jan 2022</time> · Contract via NoFeed Ltd · Remote</p>
           <ul>
-            <li>Lead backend engineer on the <a href="https://github.com/DFE-Digital/early-careers-framework">Early Career Framework</a> app for teacher professional development in England.</li>
+            <li>Core contributor to the <a href="https://github.com/DFE-Digital/early-careers-framework">Early Career Framework</a> app for teacher professional development in England.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, PostgreSQL, Docker, GitHub Actions</p>
         </article>
 
         <article class="job">
+          <h3>Senior Ruby Developer – <a href="https://www.fundingcircle.com/">Funding Circle</a></h3>
+          <p class="dates"><time datetime="2021-02">Feb 2021</time> – <time datetime="2021-09">Sep 2021</time></p>
+          <p class="meta">Freelance · Remote · Ruby on Rails, Python, Clojure, PostgreSQL, Docker, AWS, CircleCI</p>
           <img class="logo web-only" src="../img/resume/funding-circle.png" width="124" height="40" alt="Funding Circle logo" loading="lazy">
-          <h3>Lead Backend Engineer · <a href="https://www.fundingcircle.com/">Funding Circle</a></h3>
-          <p class="meta"><time datetime="2021-02">Feb 2021</time> – <time datetime="2021-09">Sep 2021</time> · Contract via NoFeed Ltd · Remote</p>
           <ul>
-            <li>Led dependency management and security vulnerability remediation across multiple production applications.</li>
-            <li>Drove the cloud migration: containerised legacy apps with Docker, added security scanning, deployed to AWS via CircleCI and Jenkins.</li>
-            <li>Maintained several internal Python services.</li>
+            <li>Rebuilt and updated the Docker images of several services in response to security advisories, managing dependencies and fixing vulnerabilities.</li>
+            <li>Developed and maintained services in Python and Clojure.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, Python, AWS, Docker, CircleCI, Jenkins</p>
         </article>
 
         <article class="job">
+          <h3>Lead Backend Engineer – <a href="https://lawbite.co.uk/">Lawbite</a></h3>
+          <p class="dates"><time datetime="2020-05">May 2020</time> – <time datetime="2021-02">Feb 2021</time></p>
+          <p class="meta">Employed · Remote · Ruby on Rails, AWS, Kubernetes</p>
           <img class="logo web-only" src="../img/resume/lawbite.jpg" width="73" height="40" alt="Lawbite logo" loading="lazy">
-          <h3>Lead Backend Engineer · <a href="https://lawbite.co.uk/">Lawbite</a></h3>
-          <p class="meta"><time datetime="2020-05">May 2020</time> – <time datetime="2021-02">Feb 2021</time> · Remote</p>
           <ul>
-            <li>Led the backend of a complete platform rewrite, architecting a microservices-based solution.</li>
-            <li>Designed and built multiple microservices and a custom CMS admin panel; worked with external teams on the portal rebuild.</li>
+            <li>Led the backend of the platform rewrite as microservices in a team of 4; the platform relaunched.</li>
+            <li>Built a custom admin CMS.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, AWS, Kubernetes</p>
         </article>
 
         <article class="job">
+          <h3>Senior Developer – <a href="https://www.justice.gov.uk/">Ministry of Justice (UK)</a></h3>
+          <p class="dates"><time datetime="2019-08">Aug 2019</time> – <time datetime="2020-02">Feb 2020</time></p>
+          <p class="meta">Freelance · London · Ruby on Rails, PostgreSQL, AWS, Kubernetes, Swagger, JSON:API</p>
           <img class="logo web-only" src="../img/resume/moj.png" width="51" height="40" alt="Ministry of Justice logo" loading="lazy">
-          <h3>Senior Developer · <a href="https://www.justice.gov.uk/">Ministry of Justice</a></h3>
-          <p class="meta"><time datetime="2019-08">Aug 2019</time> – <time datetime="2020-02">Feb 2020</time> · London, UK</p>
           <ul>
-            <li>Sole backend developer for the <a href="https://github.com/ministryofjustice/hmpps-book-secure-move-api">Book a Secure Move API</a>, managing prisoner transport logistics across the UK prison system.</li>
-            <li>Normalised complex data structures; built document uploads (Active Storage) and webhooks for real-time event notifications.</li>
-            <li class="web-only">Documented the API with Swagger, compliant with the JSON:API specification.</li>
+            <li>Sole backend developer of the <a href="https://github.com/ministryofjustice/hmpps-book-secure-move-api">Book a Secure Move API</a>, used for all prisoner transport bookings.</li>
+            <li>Ran its multi-terabyte PostgreSQL database; built document uploads and webhooks, and documented the API with Swagger (JSON:API).</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, AWS, Kubernetes, Swagger, JSON:API</p>
         </article>
 
         <article class="job">
+          <h3>Tech Lead – <a href="https://vzaar.com/">Vzaar</a></h3>
+          <p class="dates"><time datetime="2019-01">Jan 2019</time> – <time datetime="2019-08">Aug 2019</time></p>
+          <p class="meta">Employed · London · Ruby on Rails, PostgreSQL, AWS, Serverless Framework</p>
           <img class="logo web-only" src="../img/resume/vzaar.png" width="87" height="40" alt="Vzaar logo" loading="lazy">
-          <h3>Tech Lead · <a href="https://vzaar.com/">Vzaar</a></h3>
-          <p class="meta"><time datetime="2019-01">Jan 2019</time> – <time datetime="2019-08">Aug 2019</time> · London, UK</p>
           <ul>
-            <li>Tech lead on the video hosting platform; planned and executed the microservices migration after the <a href="https://www.dacast.com">Dacast</a> merger.</li>
-            <li class="web-only">Balanced legacy maintenance with new feature development.</li>
+            <li>Tech lead on the video hosting platform in a team of about 10 developers.</li>
+            <li>Planned and executed the microservices migration after the <a href="https://www.dacast.com">Dacast</a> merger.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, AWS, Serverless Framework</p>
         </article>
 
         <article class="job">
+          <h3>Tech Lead – <a href="https://utelier.com/">Utelier</a></h3>
+          <p class="dates"><time datetime="2017-12">Dec 2017</time> – <time datetime="2018-12">Dec 2018</time></p>
+          <p class="meta">Employed · London · Ruby on Rails, Elm, Elasticsearch, AWS</p>
           <img class="logo web-only" src="../img/resume/utelier.png" width="41" height="40" alt="Utelier logo" loading="lazy">
-          <h3>Tech Lead · <a href="https://utelier.com/">Utelier</a></h3>
-          <p class="meta"><time datetime="2017-12">Dec 2017</time> – <time datetime="2018-12">Dec 2018</time> · London, UK</p>
           <ul>
-            <li class="web-only">Evaluated the existing application and led the move of development from Ljubljana to London.</li>
-            <li>Led a team of 3, including recruiting and mentoring a junior developer.</li>
-            <li>Chose the stack (Rails + <a href="https://elm-lang.org">Elm</a>) and rebuilt the platform and its AWS infrastructure, with guidance from <a href="https://www.scalefactory.com/">The Scale Factory</a>.</li>
+            <li>Rebuilt the platform, an online network and marketplace connecting fashion designers with businesses, and its AWS infrastructure on Rails and <a href="https://elm-lang.org">Elm</a>.</li>
+            <li>Led a team of 3, recruited and mentored a junior developer, and moved development from Ljubljana to London.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, Elm, AWS</p>
         </article>
 
         <article class="job">
+          <h3>Senior Developer – mGage, a Vivial company</h3>
+          <p class="dates"><time datetime="2016-08">Aug 2016</time> – <time datetime="2017-11">Nov 2017</time></p>
+          <p class="meta">Employed · London · Ruby, Ruby on Rails, Elixir, Phoenix, PostgreSQL</p>
           <img class="logo web-only" src="../img/resume/mGage_Vivial_logo_rgb.png" width="111" height="40" alt="mGage logo" loading="lazy">
-          <h3>Senior Developer · mGage, a Vivial company</h3>
-          <p class="meta"><time datetime="2016-08">Aug 2016</time> – <time datetime="2017-11">Nov 2017</time> · London, UK</p>
           <ul>
-            <li>Payments team: built a unified administration interface for all company services from scratch with Phoenix and PostgreSQL.</li>
-            <li>Built the auth layer for Ruby API endpoints and an Elixir library linking the Phoenix admin app to Ruby microservices.</li>
+            <li>Built from scratch, in Phoenix, the admin UI of a new microservices platform: the single interface to all its services.</li>
+            <li>Built the auth layer for the Ruby API endpoints and an Elixir library connecting the Phoenix app to the Ruby microservices.</li>
           </ul>
-          <p class="stack"><strong>Stack:</strong> Elixir, Phoenix, Ruby on Rails, PostgreSQL</p>
         </article>
       </section>
 
-      <section aria-labelledby="open-source">
-        <h2 id="open-source">Open source</h2>
+      <section aria-labelledby="projects">
+        <h2 id="projects">Projects</h2>
 
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo-cicerone.svg" width="128" height="40" alt="Cicerone logo" loading="lazy">
-          <h3>Creator &amp; Maintainer · <a href="https://cicerone.dev">Cicerone</a></h3>
-          <p class="meta"><time datetime="2026-06">Jun 2026</time> – Present · <a href="https://github.com/torbido-hq/cicerone">github.com/torbido-hq/cicerone</a></p>
-          <ul>
-            <li>Open-source, self-hosted batch recommender engine spun out of Torbido: trains offline, writes top-K recommendations and serves them through a read-only, OpenAPI-documented HTTP API with an ops dashboard.</li>
-            <li class="web-only">Hybrid strategies (collaborative filtering, item KNN, content cold-start fallback, popularity, latest) with priority or RRF fusion, plus policies, AutoML backtesting and Prometheus metrics.</li>
-          </ul>
-          <p class="stack"><strong>Stack:</strong> Python, FastAPI, LightFM, PostgreSQL, Prometheus</p>
+        <article class="job early">
+          <h3>Creator – <a href="https://cicerone.dev">Cicerone</a></h3>
+          <p class="dates"><time datetime="2026-06">Jun 2026</time> – Present</p>
+          <p class="brief">Self-hosted batch recommender engine (Python, FastAPI) spun out of Torbido · <a href="https://cicerone.dev">cicerone.dev</a> · <a href="https://github.com/torbido-hq/cicerone">github.com/torbido-hq/cicerone</a></p>
+        </article>
+
+        <article class="job early">
+          <h3>Creator – <a href="https://roadiecalling.com">The Groupie Was a Ferret</a></h3>
+          <p class="dates"><time datetime="2026-10">Oct 2026</time> – Present</p>
+          <p class="brief">Free browser game (TypeScript, Vite, Canvas 2D); 780+ merged PRs, 95% test coverage gate · <a href="https://roadiecalling.com">roadiecalling.com</a></p>
         </article>
       </section>
 
       <section aria-labelledby="earlier">
         <h2 id="earlier">Earlier experience</h2>
 
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_ec.png" width="40" height="40" alt="EngagementConsole logo" loading="lazy">
-          <h3>Developer · The Fool s.r.l.</h3>
-          <p class="meta"><time datetime="2014-09">Sep 2014</time> – <time datetime="2016-07">Jul 2016</time> · Milan, Italy</p>
-          <p class="brief">Built EngagementConsole, a social content moderation dashboard used by Banca Mediolanum, Radio24 and Volkswagen.</p>
-          <div class="web-only">
-            <ul>
-              <li>EngagementConsole collected user-generated content from Twitter, Facebook, Instagram, Disqus and WordPress so moderators and managers could classify, analyse and manage it.</li>
-              <li>Also planned, built, deployed and maintained other web applications and data extraction services for digital asset management, copyright protection and reputation monitoring.</li>
-            </ul>
-            <p class="stack"><strong>Stack:</strong> Ruby, Ruby on Rails, Sinatra, JavaScript, MySQL, MongoDB, LMDB, GDBM, Elasticsearch</p>
-          </div>
+        <article class="job early">
+          <h3>Senior Developer – The Fool</h3>
+          <p class="dates"><time datetime="2014-09">2014</time> – <time datetime="2016-07">2016</time></p>
+          <p class="brief">Built EngagementConsole, a social content moderation dashboard used by Banca Mediolanum, Radio24 and Volkswagen, and data extraction services in plain Ruby.</p>
         </article>
 
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_antonioli.png" width="40" height="40" alt="Antonioli logo" loading="lazy">
-          <h3>Lead Developer · <a href="https://www.antonioli.eu/">Antonioli.eu</a></h3>
-          <p class="meta"><time datetime="2014-04">Apr 2014</time> – <time datetime="2014-08">Aug 2014</time> · Milan, Italy</p>
-          <p class="brief">Sole developer of a new worldwide Rails/Spree e-commerce site with multiple tax regimes; maintained the legacy Rails 2.0 site.</p>
-          <div class="web-only">
-            <ul>
-              <li>Built a thorough admin interface for non-technical staff to manage products and the sale process, coordinating with external developers.</li>
-              <li>The legacy codebase had been built up by many contributors over more than 6 years.</li>
-            </ul>
-          </div>
+        <article class="job early">
+          <h3>Lead Developer – <a href="https://www.antonioli.eu/">Antonioli.eu</a></h3>
+          <p class="dates"><time datetime="2014-04">2014</time></p>
+          <p class="brief">Sole developer of a worldwide Rails/Spree e-commerce site with multiple tax regimes.</p>
         </article>
 
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_sportboom.png" width="40" height="40" alt="Sportboom logo" loading="lazy">
-          <h3>Developer · Sportboom</h3>
-          <p class="meta"><time datetime="2012-05">May 2012</time> – <time datetime="2013-03">Mar 2013</time> · Milan, Italy</p>
-          <p class="brief">Ported a marketplace for sport enthusiasts from PHP/MySQL to Rails/PostgreSQL and drove its SEO strategy; hired and managed a team of 2 (designer, junior developer).</p>
-          <div class="web-only">
-            <p class="stack"><strong>Stack:</strong> Ruby on Rails, PostgreSQL, Bootstrap</p>
-          </div>
+        <article class="job early">
+          <h3>Lead Developer – Sportboom</h3>
+          <p class="dates"><time datetime="2012-05">2012</time> – <time datetime="2013-03">2013</time></p>
+          <p class="brief">Ported a sports marketplace from PHP/MySQL to Rails/PostgreSQL; hired and managed a team of 2.</p>
         </article>
 
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_stylejam.png" width="107" height="40" alt="StyleJam logo" loading="lazy">
-          <h3>Founder &amp; Developer · StyleJam</h3>
-          <p class="meta"><time datetime="2011-01">Jan 2011</time> – <time datetime="2012-02">Feb 2012</time> · Seattle, WA</p>
-          <p class="brief">Sole founder of a seed-funded (H-Farm) design showcase platform, covering development, sales and operations.</p>
-          <div class="web-only">
-            <ul>
-              <li>A reinterpretation of <a href="http://www.csszengarden.com/">CSS Zen Garden</a> where designers styled a shared page with their own data and CSS, similar to <a href="https://carbonmade.com/">Carbonmade</a>.</li>
-              <li>Handled development, PR, marketing, sales, accounting and system administration.</li>
-            </ul>
-            <p class="stack"><strong>Stack:</strong> Ruby on Rails, MongoDB, S3, Goliath</p>
-          </div>
+        <article class="job early">
+          <h3>Founder – StyleJam</h3>
+          <p class="dates"><time datetime="2011-01">2011</time> – <time datetime="2012-02">2012</time></p>
+          <p class="brief">Design showcase platform, seed-funded by H-Farm.</p>
         </article>
 
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_zooppa.png" width="40" height="40" alt="Zooppa logo" loading="lazy">
-          <h3>CTO · <a href="http://zooppa.com/">Zooppa</a></h3>
-          <p class="meta"><time datetime="2007-04">Apr 2007</time> – <time datetime="2010-12">Dec 2010</time> · Treviso, Italy and Seattle, WA</p>
-          <ul>
-            <li>Built and owned the architecture of Zooppa from the ground up: a crowdsourcing platform connecting brands with a creative community of 350,000+ members for video and graphic design campaigns.</li>
-            <li>Built and led a team of 4 from scratch (developers, designers, sysadmins); also managed the product for part of this period.</li>
-          </ul>
-          <p class="stack"><strong>Stack:</strong> Ruby on Rails, MySQL</p>
+        <article class="job early">
+          <h3>CTO – <a href="http://zooppa.com/">Zooppa</a></h3>
+          <p class="dates"><time datetime="2007-04">2007</time> – <time datetime="2010-12">2010</time></p>
+          <p class="brief">Crowdsourcing platform with a 350k+ creative community; clients included Google, Nike, Microsoft, AT&amp;T and Procter &amp; Gamble.</p>
         </article>
 
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_hotchalk.png" width="67" height="40" alt="Hotchalk logo" loading="lazy">
-          <h3>Developer · Hotchalk</h3>
-          <p class="meta"><time datetime="2006-10">Oct 2006</time> – <time datetime="2007-03">Mar 2007</time> · Campbell, CA</p>
-          <p class="brief">Rewrote a Java application in Rails with full test coverage for launch; low-defect release with 30k+ registered users on day one.</p>
+        <article class="job early">
+          <h3>Developer – Hotchalk</h3>
+          <p class="dates"><time datetime="2006-10">2006</time> – <time datetime="2007-03">2007</time></p>
+          <p class="brief">Rewrote a Java application in Rails; 30k+ registered users on launch day.</p>
         </article>
 
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_assembla.png" width="67" height="40" alt="Assembla logo" loading="lazy">
-          <h3>Developer · Assembla</h3>
-          <p class="meta"><time datetime="2006-03">Mar 2006</time> – <time datetime="2006-09">Sep 2006</time> · Needham, MA</p>
-          <p class="brief">Contributed to the initial implementation of Breakout, a Rails precursor to GitHub for hosting code via SVN and Trac.</p>
-        </article>
-
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_rpaw.png" width="29" height="40" alt="Ruby per applicazioni web book cover" loading="lazy">
-          <h3>Author · Apogeo</h3>
-          <p class="meta"><time datetime="2006-05">May 2006</time> – <time datetime="2006-09">Sep 2006</time> · Milan, Italy</p>
+        <article class="job early">
+          <h3>Author – Apogeo</h3>
+          <p class="dates"><time datetime="2006-05">2006</time></p>
           <p class="brief">Wrote the database chapter of <cite>Ruby per applicazioni web</cite>, the first Italian-language book about Ruby.</p>
-        </article>
-
-        <article class="job">
-          <h3>Independent Consultant · Various clients</h3>
-          <p class="meta"><time datetime="2003">2003</time> – <time datetime="2005">2005</time> · Italy</p>
-          <p class="brief">Built a Python/Zope website for Monte dei Paschi di Siena and a Python/wxPython fax server client for Telecom Italia.</p>
-        </article>
-
-        <article class="job">
-          <img class="logo web-only" src="../img/resume/logo_neato.png" width="47" height="40" alt="Neato logo" loading="lazy">
-          <h3>Developer · Neato Europe</h3>
-          <p class="meta"><time datetime="2003">2003</time> – <time datetime="2004">2004</time> · Mantova, Italy</p>
-          <p class="brief">Built the e-commerce site (ported from ASP 3 to PHP) and a CRM, and administered the company's FreeBSD servers.</p>
         </article>
       </section>
 
@@ -423,7 +363,7 @@
         <p>Italian (native) · English (native)</p>
       </section>
 
-      <footer class="updated">Last updated <time datetime="2026-11-01">November 2026</time></footer>
+      <footer class="updated">Last updated <time datetime="2026-11-26">November 2026</time></footer>
     </main>
   </body>
 </html>

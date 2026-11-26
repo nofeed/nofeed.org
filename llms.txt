@@ -4,15 +4,18 @@
 
 - Availability: open to contract (B2B, Italian VAT number) or permanent roles, fully remote across Europe (CET). EU and US citizen.
 - Languages: Italian (native), English (native).
-- Skills: Ruby on Rails, Hotwire, Grape, Karafka, Elixir, Phoenix, Python, FastAPI, Django, PostgreSQL, Redis, AWS, Kubernetes, Docker, microservices, API design, technical leadership and mentoring.
+- Skills: Ruby, Ruby on Rails, Hotwire, Tailwind CSS, Grape, Karafka, Elixir, Phoenix, Python, FastAPI, Django, PostgreSQL, Redis, AWS, Kubernetes, Docker, microservices, API design, technical leadership and mentoring.
 
 ## Key experience
 
 - Torbido (2026–present): founder and sole developer of a Ruby on Rails 8 marketplace for Italian craft beer and artisanal spirits, in production.
 - Cicerone (2026–present): creator of an open-source, self-hosted batch recommender engine in Python (FastAPI, LightFM).
-- indigo.ai (2025–2026): software engineer on Elixir/Phoenix; raised test coverage from 16% to 40%.
-- Chorally (2023–2025): team lead of 6; rebuilt the legacy architecture as Ruby microservices on Kubernetes, cutting resource consumption by 70%.
-- 2020–2023: Lead Backend Engineer for IFAD, Cabinet Office, Mara, Soho House, Department for Education and Funding Circle (contracts via NoFeed Ltd), and Lawbite.
+- The Groupie Was a Ferret (2026–present): creator of a free browser game in TypeScript (Vite, Canvas 2D), live at https://roadiecalling.com.
+- indigo.ai (2025–2026): senior Elixir developer (freelance); built the RAG retrieval layer (pgvector) of a conversational AI platform and raised test coverage from 16% to 40%.
+- Telecom Italia and Safer (2025–2026): Python developer (freelance); a Tenable-based security posture system and a Django production dashboard.
+- Chorally (2023–2025): team lead of 6 (freelance); rebuilt the legacy architecture as Ruby services on Kubernetes, cutting resource usage by 70%.
+- 2021–2023: freelance Ruby developer for IFAD, Mara, Soho House and Funding Circle; lead Ruby developer for the Cabinet Office and Department for Education.
+- Lawbite (2020–2021): lead backend engineer on the platform rewrite.
 - Ministry of Justice (2019–2020): sole backend developer of the Book a Secure Move API.
 - Earlier: tech lead in London (Utelier, Vzaar), Elixir/Phoenix at mGage, CTO of Zooppa (2007–2010), co-author of the first Italian-language book on Ruby.
 
@@ -20,6 +23,7 @@
 
 - [Resume](https://nofeed.org/resume/): full CV (HTML)
 - [CV (PDF)](https://nofeed.org/resume/cv.pdf): 2-page PDF
+- [Curriculum (italiano)](https://nofeed.org/resume/it/): Italian CV (HTML), [PDF](https://nofeed.org/resume/cv-it.pdf)
 - [GitHub](https://github.com/ngw)
 - [LinkedIn](https://www.linkedin.com/in/nwieland/)
 - Email: ngw@nofeed.org

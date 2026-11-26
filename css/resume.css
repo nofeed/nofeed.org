@@ -131,6 +131,11 @@ address {
   background: var(--surface);
 }
 
+.lang-link {
+  margin-left: 0.75rem;
+  font-weight: 600;
+}
+
 .photo {
   flex: none;
   width: 120px;
@@ -166,16 +171,14 @@ p {
   margin-bottom: 0.25rem;
 }
 
-/* Jobs */
+/* Jobs: role – company left, dates right; type · location · stack below. */
 
 .job {
-  margin-bottom: 1.5rem;
-}
-
-.job::after {
-  content: "";
-  display: table;
-  clear: both;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 1rem;
+  align-items: baseline;
+  margin-bottom: 1.25rem;
 }
 
 .job h3 {
@@ -184,14 +187,26 @@ p {
   line-height: 1.35;
 }
 
+.job .dates {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.925rem;
+  white-space: nowrap;
+}
+
 .job .meta {
   margin: 0.1rem 0 0.4rem;
   color: var(--muted);
   font-size: 0.925rem;
 }
 
+.job ul,
+.job .brief {
+  grid-column: 1 / -1;
+}
+
 .job ul {
-  margin: 0 0 0.4rem;
+  margin: 0;
   padding-left: 1.1rem;
 }
 
@@ -199,22 +214,34 @@ p {
   margin-bottom: 0.2rem;
 }
 
-.stack {
-  font-size: 0.925rem;
-  color: var(--muted);
-}
-
-.stack strong {
-  color: var(--fg);
-}
-
 .logo {
-  float: right;
+  grid-column: 2;
+  grid-row: 2;
+  justify-self: end;
+  align-self: start;
   width: auto;
-  height: 40px;
-  max-width: 140px;
-  margin: 0 0 0.5rem 1rem;
+  height: 28px;
+  max-width: 120px;
   object-fit: contain;
+}
+
+/* Earlier experience and open source: one line each. */
+
+.job.early {
+  grid-template-columns: 14rem 1fr auto;
+  margin-bottom: 0.4rem;
+}
+
+.job.early .brief {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+}
+
+.gdpr {
+  margin-top: 1.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
 }
 
 .updated {
@@ -235,6 +262,16 @@ p {
 
   .logo {
     display: none;
+  }
+
+  .job,
+  .job.early {
+    grid-template-columns: 1fr;
+  }
+
+  .job.early .brief {
+    grid-column: 1;
+    grid-row: auto;
   }
 }
 
@@ -317,39 +354,25 @@ p {
     break-inside: avoid;
   }
 
-  .job h3,
-  .job .meta {
-    display: inline;
+  .job.early {
+    grid-template-columns: 19rem 1fr auto;
+    margin-bottom: 0.15rem;
   }
 
   .job h3 {
     font-size: 1.05rem;
   }
 
+  .job .dates,
   .job .meta {
-    margin: 0 0 0 0.6rem;
     font-size: 0.95rem;
   }
 
-  .job ul,
-  .job .brief {
-    margin-top: 0.1rem;
-  }
-
-  .job ul {
-    margin-bottom: 0.1rem;
+  .job .meta {
+    margin: 0 0 0.1rem;
   }
 
   .job li {
     margin-bottom: 0.05rem;
-  }
-
-  .stack {
-    font-size: 0.95rem;
-    margin-bottom: 0;
-  }
-
-  .job .brief {
-    margin-bottom: 0;
   }
 }
