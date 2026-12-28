@@ -1,11 +1,11 @@
 #!/bin/sh
-# Regenerates resume/cv.pdf and resume/cv-it.pdf from the English and Italian
-# resume pages using their print stylesheet.
+# Regenerates the PDFs in resume/ from the general and AI resume pages, in
+# English and Italian, using their print stylesheet.
 # Needs a Chromium-based browser; set BROWSER to override the default (Brave).
 set -eu
 cd "$(dirname "$0")/.."
 BROWSER="${BROWSER:-/Applications/Brave Browser.app/Contents/MacOS/Brave Browser}"
-for pair in "index.html cv.pdf" "it/index.html cv-it.pdf"; do
+for pair in "index.html cv.pdf" "it/index.html cv-it.pdf" "ai/index.html cv-ai.pdf" "ai/it/index.html cv-ai-it.pdf"; do
   set -- $pair
   rm -f "resume/$2"
   # The browser can exit non-zero from its shutdown watchdog after writing the
