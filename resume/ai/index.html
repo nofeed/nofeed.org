@@ -53,7 +53,7 @@
 
       <section aria-labelledby="summary">
         <h2 id="summary">Summary</h2>
-        <p>AI engineer with 20+ years building and leading production systems in <strong>Python</strong>, <strong>Elixir</strong> and <strong>Ruby</strong>. Built the <strong>RAG</strong> retrieval layer used by every customer of indigo.ai's conversational AI platform, and raised its test coverage from 16% to 40%. Creator of Cicerone, an open-source <strong>recommender engine</strong> with offline evaluation and A/B testing, and of wwft, an <strong>MCP server</strong>. Strong in what gets AI into production and keeps it reliable: data, APIs, testing and infrastructure.</p>
+        <p>AI engineer with 20+ years building and leading production systems in <strong>Python</strong>, <strong>Elixir</strong> and <strong>Ruby</strong>. Built the <strong>RAG</strong> retrieval layer used by every customer of indigo.ai's conversational AI platform, and raised its test coverage from 16% to 40%. Creator of Cicerone, an open-source <strong>recommender engine</strong> with offline evaluation and A/B testing, and of wwft, an <strong>MCP server</strong>. Also experienced in the data, APIs, testing and infrastructure behind production systems.</p>
       </section>
 
       <section aria-labelledby="skills">
@@ -79,8 +79,8 @@
           <p class="dates"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-07">Jul 2026</time></p>
           <p class="meta">Freelance · Remote · Elixir, Phoenix, pgvector</p>
           <ul>
-            <li>Built the RAG retrieval layer, in production, of the conversational AI platform, used by all customers: it pulls data from a pgvector database and supplies it as context to new chats.</li>
-            <li>Wrote thousands of automated tests, raising coverage from 16% to 40% and uncovering a good number of bugs.</li>
+            <li>Built the RAG retrieval layer of the conversational AI platform, in production and used by all customers: it retrieves data from pgvector and supplies it as context to new chats.</li>
+            <li>Wrote thousands of automated tests, which raised coverage from 16% to 40% and exposed many bugs.</li>
           </ul>
         </article>
 
@@ -90,7 +90,7 @@
           <p class="meta">Open source · Python, FastAPI, LightFM, RecTools, PostgreSQL · <a href="https://github.com/torbido-hq/cicerone">github.com/torbido-hq/cicerone</a></p>
           <ul>
             <li>Self-hosted recommender engine: trains hybrid models offline (LightFM, item-KNN, optional SASRec and BERT4Rec) and serves precomputed top-K results through a read-only HTTP API.</li>
-            <li>Chooses models by backtesting on time-based splits (NDCG, MAP, Recall@K), runs sticky A/B tests of whole ranking recipes and handles cold-start users.</li>
+            <li>Selects models by backtesting on past data (NDCG, MAP, Recall@K), A/B tests complete ranking configurations and covers users with no history (cold start).</li>
           </ul>
         </article>
 
@@ -99,7 +99,7 @@
           <p class="dates"><time datetime="2026-11">Nov 2026</time> – Present</p>
           <p class="meta">Open source, experimental · Python, MCP, sentence-transformers · <a href="https://github.com/nofeed/wwft">github.com/nofeed/wwft</a></p>
           <ul>
-            <li>Local MCP server that lets Claude search several job sources as one merged list, with optional resume matching through a local embedding model.</li>
+            <li>Local MCP server that lets Claude search several job sources at once and get a single list, optionally ranked by similarity to the user's resume with a local embedding model.</li>
           </ul>
         </article>
 
@@ -108,8 +108,8 @@
           <p class="dates"><time datetime="2026-02">Feb 2026</time> – Present</p>
           <p class="meta">Marketplace for craft beer and spirits, currently on standby · Ruby on Rails 8, Claude API, PostgreSQL</p>
           <ul>
-            <li>Built a Claude pipeline that writes producer profiles in several languages, in stages so that later sections do not repeat earlier ones, with retries and partial-failure handling.</li>
-            <li>Used Claude to extract structured onboarding data from producers' websites, leaving empty what the text does not support.</li>
+            <li>Built a pipeline that uses Claude to write producer profiles in several languages. It works in stages, so later sections do not repeat earlier ones, and failed parts can be regenerated.</li>
+            <li>Used Claude to extract structured onboarding data from producers' websites, leaving a field empty when the site did not provide the information.</li>
           </ul>
         </article>
       </section>
@@ -122,7 +122,7 @@
           <p class="dates"><time datetime="2026-02">Feb 2026</time> – <time datetime="2026-03">Mar 2026</time></p>
           <p class="meta">Freelance · Remote · Python, Django</p>
           <ul>
-            <li>Built a Django dashboard for work orders, produced parts and production times, used across the company and running in production.</li>
+            <li>Built a Django dashboard for work orders, produced parts and production times, in production and used across the company.</li>
           </ul>
         </article>
 
@@ -173,7 +173,7 @@
           <p class="meta">Freelance · Remote · Ruby on Rails, Grape, PostgreSQL, Docker, AWS</p>
           <img class="logo web-only" src="../../img/resume/logo_mara.png" width="30" height="40" alt="Mara logo" loading="lazy">
           <ul>
-            <li>Built the backend for the MVP launch (web, iOS, Android) of a cryptocurrency wallet for African markets: Rails/Grape microservices for administration, with SSO, and user management.</li>
+            <li>Built the backend for the MVP launch (web, iOS, Android) of a cryptocurrency wallet for African markets: Rails/Grape microservices for administration (with SSO) and user management.</li>
           </ul>
         </article>
 
@@ -214,7 +214,7 @@
           <p class="meta">Employed · Remote · Ruby on Rails, AWS, Kubernetes</p>
           <img class="logo web-only" src="../../img/resume/lawbite.jpg" width="73" height="40" alt="Lawbite logo" loading="lazy">
           <ul>
-            <li>Led the backend of the platform rewrite as microservices in a team of 4; the platform relaunched.</li>
+            <li>Led the backend work on rewriting the platform as microservices, in a team of 4; the platform relaunched.</li>
           </ul>
         </article>
 
@@ -256,7 +256,7 @@
           <p class="dates"><time datetime="2017-02">Feb 2017</time> – <time datetime="2017-11">Nov 2017</time></p>
           <p class="meta">Employed · Elixir, Twilio</p>
           <ul>
-            <li>Built a rule-based bot, in production, that took customers' bets automatically, integrated with Facebook, Twitter, Twilio and many other channels.</li>
+            <li>Built a rule-based bot that took customers' bets automatically in production, integrated with Facebook, Twitter, Twilio and many other channels.</li>
           </ul>
         </article>
 

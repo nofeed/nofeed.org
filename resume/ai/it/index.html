@@ -54,7 +54,7 @@
 
       <section aria-labelledby="summary">
         <h2 id="summary">Profilo</h2>
-        <p>AI engineer con oltre 20 anni di esperienza nella costruzione e nella guida di sistemi in produzione con <strong>Python</strong>, <strong>Elixir</strong> e <strong>Ruby</strong>. Ho costruito il livello di retrieval <strong>RAG</strong> usato da tutti i clienti della piattaforma di AI conversazionale di indigo.ai e portato la copertura dei suoi test dal 16% al 40%. Ho creato Cicerone, un <strong>motore di raccomandazione</strong> open source con valutazione offline e A/B test, e wwft, un <strong>server MCP</strong>. Il mio punto di forza è portare l'AI in produzione e renderla affidabile: dati, API, test e infrastruttura.</p>
+        <p>AI engineer con oltre 20 anni di esperienza nella costruzione e nella guida di sistemi in produzione con <strong>Python</strong>, <strong>Elixir</strong> e <strong>Ruby</strong>. Ho costruito il livello di retrieval <strong>RAG</strong> usato da tutti i clienti della piattaforma di AI conversazionale di indigo.ai e portato la copertura dei suoi test dal 16% al 40%. Ho creato Cicerone, un <strong>motore di raccomandazione</strong> open source con valutazione offline e A/B test, e wwft, un <strong>server MCP</strong>. Ho esperienza anche con dati, API, test e infrastruttura dei sistemi in produzione.</p>
       </section>
 
       <section aria-labelledby="skills">
@@ -80,8 +80,8 @@
           <p class="dates"><time datetime="2025-09">set 2025</time> – <time datetime="2026-07">lug 2026</time></p>
           <p class="meta">Freelance · Remoto · Elixir, Phoenix, pgvector</p>
           <ul>
-            <li>Ho costruito il livello di retrieval RAG, in produzione, della piattaforma di AI conversazionale, usato da tutti i clienti: recupera i dati da un database pgvector e li fornisce come contesto alle nuove chat.</li>
-            <li>Ho scritto migliaia di test automatici, portando la copertura dal 16% al 40% e trovando un buon numero di bug.</li>
+            <li>Ho costruito il livello di retrieval RAG della piattaforma di AI conversazionale, in produzione e usato da tutti i clienti: recupera i dati da pgvector e li fornisce come contesto alle nuove chat.</li>
+            <li>Ho scritto migliaia di test automatici, che hanno portato la copertura dal 16% al 40% e fatto emergere molti bug.</li>
           </ul>
         </article>
 
@@ -91,7 +91,7 @@
           <p class="meta">Open source · Python, FastAPI, LightFM, RecTools, PostgreSQL · <a href="https://github.com/torbido-hq/cicerone">github.com/torbido-hq/cicerone</a></p>
           <ul>
             <li>Motore di raccomandazione self-hosted: addestra offline modelli ibridi (LightFM, item-KNN, SASRec e BERT4Rec opzionali) e serve i risultati top-K precalcolati con un'API HTTP in sola lettura.</li>
-            <li>Sceglie i modelli con backtest su finestre temporali (NDCG, MAP, Recall@K), esegue A/B test su intere configurazioni di ranking e gestisce gli utenti nuovi (cold start).</li>
+            <li>Sceglie i modelli con backtest sui dati passati (NDCG, MAP, Recall@K), confronta con A/B test configurazioni di ranking complete e gestisce gli utenti senza storico (cold start).</li>
           </ul>
         </article>
 
@@ -100,7 +100,7 @@
           <p class="dates"><time datetime="2026-11">nov 2026</time> – oggi</p>
           <p class="meta">Open source, sperimentale · Python, MCP, sentence-transformers · <a href="https://github.com/nofeed/wwft">github.com/nofeed/wwft</a></p>
           <ul>
-            <li>Server MCP locale con cui Claude cerca lavoro su più fonti in un'unica lista, con confronto opzionale con il curriculum tramite un modello di embedding locale.</li>
+            <li>Server MCP locale con cui Claude cerca offerte di lavoro su più fonti e ottiene un'unica lista, ordinabile per somiglianza con il curriculum grazie a un modello di embedding locale.</li>
           </ul>
         </article>
 
@@ -109,8 +109,8 @@
           <p class="dates"><time datetime="2026-02">feb 2026</time> – oggi</p>
           <p class="meta">Marketplace di birra artigianale e distillati, ora in standby · Ruby on Rails 8, Claude API, PostgreSQL</p>
           <ul>
-            <li>Ho costruito una pipeline con Claude che scrive i profili dei produttori in più lingue, a fasi perché le sezioni successive non ripetano le precedenti, con nuovi tentativi e gestione dei fallimenti parziali.</li>
-            <li>Ho usato Claude per estrarre dati strutturati dai siti dei produttori, lasciando vuoto ciò che il testo non conferma.</li>
+            <li>Ho costruito una pipeline che usa Claude per scrivere i profili dei produttori in più lingue. Lavora a fasi, così le sezioni non si ripetono, e le parti non riuscite si possono rigenerare.</li>
+            <li>Ho usato Claude per estrarre dati strutturati dai siti dei produttori, lasciando vuoti i campi per cui il sito non dava informazioni.</li>
           </ul>
         </article>
       </section>
@@ -123,7 +123,7 @@
           <p class="dates"><time datetime="2026-02">feb 2026</time> – <time datetime="2026-03">mar 2026</time></p>
           <p class="meta">Freelance · Remoto · Python, Django</p>
           <ul>
-            <li>Ho realizzato una dashboard Django per ordini di lavoro, pezzi prodotti e tempi di produzione, usata da tutta l'azienda e in produzione.</li>
+            <li>Ho realizzato una dashboard Django per ordini di lavoro, pezzi prodotti e tempi di produzione, in produzione e usata da tutta l'azienda.</li>
           </ul>
         </article>
 
@@ -174,7 +174,7 @@
           <p class="meta">Freelance · Remoto · Ruby on Rails, Grape, PostgreSQL, Docker, AWS</p>
           <img class="logo web-only" src="../../../img/resume/logo_mara.png" width="30" height="40" alt="Logo Mara" loading="lazy">
           <ul>
-            <li>Ho costruito il backend per il lancio dell'MVP (web, iOS, Android) di un wallet di criptovalute per i mercati africani: microservizi Rails/Grape per l'amministrazione, con SSO, e la gestione utenti.</li>
+            <li>Ho costruito il backend per il lancio dell'MVP (web, iOS, Android) di un wallet di criptovalute per i mercati africani: microservizi Rails/Grape per l'amministrazione (con SSO) e la gestione utenti.</li>
           </ul>
         </article>
 
@@ -204,7 +204,7 @@
           <p class="meta">Freelance · Remoto · Ruby on Rails, Python, Clojure, PostgreSQL, Docker, AWS, CircleCI</p>
           <img class="logo web-only" src="../../../img/resume/funding-circle.png" width="124" height="40" alt="Logo Funding Circle" loading="lazy">
           <ul>
-            <li>Ho ricostruito e aggiornato le immagini Docker di diversi servizi in seguito ad advisory di sicurezza, gestendo le dipendenze e correggendo le vulnerabilità.</li>
+            <li>Ho ricostruito e aggiornato le immagini Docker di diversi servizi in seguito ad avvisi di sicurezza, gestendo le dipendenze e correggendo le vulnerabilità.</li>
             <li>Ho sviluppato e mantenuto servizi in Python e Clojure.</li>
           </ul>
         </article>
@@ -215,7 +215,7 @@
           <p class="meta">Dipendente · Remoto · Ruby on Rails, AWS, Kubernetes</p>
           <img class="logo web-only" src="../../../img/resume/lawbite.jpg" width="73" height="40" alt="Logo Lawbite" loading="lazy">
           <ul>
-            <li>Ho guidato il backend della riscrittura della piattaforma a microservizi in un team di 4; la piattaforma è stata rilanciata.</li>
+            <li>Ho guidato lo sviluppo backend nella riscrittura della piattaforma a microservizi, in un team di 4; la piattaforma è stata rilanciata.</li>
           </ul>
         </article>
 
@@ -257,7 +257,7 @@
           <p class="dates"><time datetime="2017-02">feb 2017</time> – <time datetime="2017-11">nov 2017</time></p>
           <p class="meta">Dipendente · Elixir, Twilio</p>
           <ul>
-            <li>Ho sviluppato un bot a regole, in produzione, che riceveva le scommesse dei clienti, integrato con Facebook, Twitter, Twilio e molti altri canali.</li>
+            <li>Ho sviluppato un bot a regole che in produzione riceveva in automatico le scommesse dei clienti, integrato con Facebook, Twitter, Twilio e molti altri canali.</li>
           </ul>
         </article>
 
@@ -283,7 +283,7 @@
 
         <article class="job">
           <h3>CTO – <a href="http://zooppa.com/">Zooppa</a> (<time datetime="2007-04">2007</time> – <time datetime="2010-12">2010</time>)</h3>
-          <p class="brief">Crowdsourcing con una community creativa di oltre 350.000 membri; clienti tra cui Google, Nike, Microsoft, AT&amp;T e Procter &amp; Gamble.</p>
+          <p class="brief">Piattaforma di crowdsourcing con oltre 350.000 creativi; clienti tra cui Google, Nike, Microsoft, AT&amp;T e Procter &amp; Gamble.</p>
         </article>
 
         <article class="job">
